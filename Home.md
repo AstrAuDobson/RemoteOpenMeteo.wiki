@@ -1,6 +1,6 @@
 # Matériel :
-- carte arduino D1 mini + pcb minni : obligatoire si utilisation des 3D du boîtier fournis
-- capteur bm280 ou bmp280 + DHT
+- carte arduino D1 mini + pcb minni : obligatoire si utilisation des 3D du boîtier fourni
+- capteur bme280 ou bmp280 + DHT
 - bouton poussoir
 - écran oled 0,96"
 - câbles dupont
@@ -13,3 +13,23 @@ Dans le cas de l'utilisation d'un DHT, vous pouvez connecter la pin Data sur la 
 Souder la carte D1 mini sur la carte PCB mini, connecter les capteurs comme indiqué précédemment.
 
 ![ROM_cablage](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/c525537e-23f5-40a3-8603-27489dd5fcf8)
+
+
+# Firmware :
+Dans l'environnement de développement arduino IDE, ajouter les bibliothèques suivantes :
+Adafruit BME280 library
+ ou
+Adafruit BMP280 library et DHT sensor library
+(ces bibliothèques sont directeent disponibles de puis le gestionnaire de bibliothèque.)
+
+Pour ajouter la bibliothèque ROM, aller dans "sketch/include library/ Add .ZIP library" et ouvrez le zip ROM_LIB.
+
+Dans "Fichier/Examples", il est possible maintenant d'ouvrir le code correspondant à votre montage 
+![ROM_V1_lib_install](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/e83291f5-4dec-4d01-b6e4-0823d554b7b8)
+
+
+
+
+
+
+
