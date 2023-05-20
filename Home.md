@@ -39,3 +39,7 @@ Téléverser le code sur la carte.
 Installer le driver Ascom disponible dans le dossier
 
 
+# Utilisation
+Dans N.I.N.A, aller dans "Weather" et sélectionner "Remote Open Meteo" puis dans paramètres, sélectionner le port COM auquel est relié la station
+![ROM_V1_nina](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/44f03465-ec4e-4a96-8b99-27a73e8df978)
+
