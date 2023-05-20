@@ -20,7 +20,7 @@ Dans l'environnement de développement arduino IDE, ajouter les bibliothèques s
 Adafruit BME280 library
  ou
 Adafruit BMP280 library et DHT sensor library
-(ces bibliothèques sont directeent disponibles de puis le gestionnaire de bibliothèque.)
+(ces bibliothèques sont directement disponibles de puis le gestionnaire de bibliothèque.)
 
 Pour ajouter la bibliothèque ROM, aller dans "sketch/include library/ Add .ZIP library" et ouvrez le zip ROM_V1_LIB.zip.
 
@@ -36,10 +36,11 @@ Téléverser le code sur la carte.
 <b>Attention :</b> le bouton sert allumer/éteindre l'écran pour limiter la pollution lumineuse de celui-ci.
 
 # Driver ASCOM
-Installer le driver Ascom disponible dans le dossier
+Installer le driver Ascom  : "Remote Open Meteo setup.exe"
 
 
 # Utilisation
 Dans N.I.N.A, aller dans "Weather" et sélectionner "Remote Open Meteo" puis dans paramètres, sélectionner le port COM auquel est relié la station
 ![ROM_V1_nina](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/44f03465-ec4e-4a96-8b99-27a73e8df978)
 
+Appuyer sur "Connecter"
