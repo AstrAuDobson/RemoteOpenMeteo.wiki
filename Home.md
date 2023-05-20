@@ -2,7 +2,7 @@
 - carte arduino D1 mini + pcb minni : obligatoire si utilisation des 3D du boîtier fourni
 - capteur bme280 ou bmp280 + DHT
 - bouton poussoir
-- écran oled 0,96"
+- écran oled 0,96" i2c
 - câbles dupont
 - boîtier imprimé 3d
 
