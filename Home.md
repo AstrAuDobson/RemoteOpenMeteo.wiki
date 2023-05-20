@@ -28,7 +28,8 @@ Dans "Fichier/Examples", il est possible maintenant d'ouvrir le code corresponda
 ![ROM_V1_lib_install](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/e83291f5-4dec-4d01-b6e4-0823d554b7b8)
 
 
-
+Renseigner les pins associées au bouton et au cpateur DHT si utilisé
+![ROM_V1_pins](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/a7de3ce0-5d4d-4f59-b730-342497444e07)
 
 
 
