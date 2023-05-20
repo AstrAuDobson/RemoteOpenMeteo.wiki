@@ -1,4 +1,4 @@
-# Matériel :
+# Matériel
 - carte arduino D1 mini + pcb minni : obligatoire si utilisation des 3D du boîtier fourni
 - capteur bme280 ou bmp280 + DHT
 - bouton poussoir
@@ -32,5 +32,10 @@ Renseigner les pins associées au bouton et au cpateur DHT si utilisé
 ![ROM_V1_pins](https://github.com/AstrAuDobson/RemoteOpenMeteo/assets/108142120/a7de3ce0-5d4d-4f59-b730-342497444e07)
 
 
+Téléverser le code sur la carte. 
+<b>Attention :</b> le bouton sert allumer/éteindre l'écran pour limiter la pollution lumineuse de celui-ci.
+
+# Driver ASCOM
+Installer le driver Ascom disponible dans le dossier
 
 
